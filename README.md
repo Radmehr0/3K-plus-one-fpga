@@ -77,11 +77,16 @@ Eight states, each with one clear job. The current state name is shown live on t
 - Every control signal has a default `'0'`, so **no latches are inferred**
 
 **Display:** AN7 to AN4 show the state name, AN3 shows `number`, AN1 and AN0 show `term`.
-<div align="center">
 
-![ASM chart](docs/asm_chart/asm_chart.png)
 
-![Datapath and control unit](docs/datapath_diagram/datapath_control.png)
+ ## ASM chart
+ <div align="center">
+<img src="docs/asm_chart/asm_chart.png" alt="ASM chart" width="500">
+ </div>
+
+## Datapath and control unit
+ <div align="center">
+<img src="docs/datapath_diagram/datapath_control.png" alt="Datapath and control unit" width="700">
 
 </div>
 
@@ -109,13 +114,11 @@ Both designs stop at **number = 6 with 9 terms**. Part 2 is three times slower b
 | `done_out` | V11 | Green LED |
 | `an[7:0]`, `sseg[7:0]` | — | 7-segment display (active-low) |
 
-### Board photo
+## Board photo
 
 <p align="center">
     <img src="docs/board_photo/board_photo.jpg" alt="Board showing donE 6" width="450">
 </p>
-
-![Board showing donE 6](docs/board_photo/board_photo.jpg)
 
 ---
 
