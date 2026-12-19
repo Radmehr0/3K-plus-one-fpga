@@ -26,7 +26,7 @@ The design searches for the **first number whose 3k+1 sequence has at least 9 te
 
 When the answer is found, the search freezes, the `done` LED turns on, and the 7-segment display shows the result.
 
-The same algorithm is built **two methods**:
+The same algorithm is built **two ways**:
 
 - **Part 1:** one single clocked process
 - **Part 2:** an ASM-based control unit (Moore FSM) with a separate datapath
@@ -39,6 +39,8 @@ https://github.com/user-attachments/assets/35d76e0e-d342-4619-873c-1124db325b11
 
 
 </div>
+
+![Board showing donE 6](docs/board_photo/board_photo.jpg)
 
 ## Part 1: Single clocked process
 
@@ -76,10 +78,14 @@ Eight states, each with one clear job. The current state name is shown live on t
 - Every control signal has a default `'0'`, so **no latches are inferred**
 
 **Display:** AN7 to AN4 show the state name, AN3 shows `number`, AN1 and AN0 show `term`.
+<div align="center">
 
-<!-- Add docs/asm_chart.png and docs/datapath.png here -->
-<!-- ![ASM chart](docs/asm_chart.png) -->
-<!-- ![Datapath](docs/datapath.png) -->
+![ASM chart](docs/asm_chart/asm_chart.png)
+
+![Datapath and control unit](docs/datapath_diagram/datapath_control.png)
+
+</div>
+
 
 
 ## Synthesis Results
@@ -103,4 +109,7 @@ Both designs stop at **number = 6 with 9 terms**. Part 2 is three times slower b
 | `reset` | N17 | Centre button (BTNC) |
 | `done_out` | V11 | Green LED |
 | `an[7:0]`, `sseg[7:0]` | — | 7-segment display (active-low) |
+
+Schematics: [Part 1 RTL](docs/schematics/part1_process/RTL_schematic.pdf) · [Part 2 RTL](docs/schematics/part2_asm/RTL_schematic.pdf)
+Waveforms: [Part 1](docs/waveforms/part1_process/waveP1.pdf) · [Part 2 full](docs/waveforms/part2_asm/fullWaveP2.pdf)
 
