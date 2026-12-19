@@ -98,8 +98,3 @@ Both designs stop at **number = 6 with 9 terms**. Part 2 is three times slower b
 | `done_out` | V11 | Green LED |
 | `an[7:0]`, `sseg[7:0]` | — | 7-segment display (active-low) |
 
----
-<div align="center">
-*Built with VHDL, the court of "3K+1".*
-
-</div>
