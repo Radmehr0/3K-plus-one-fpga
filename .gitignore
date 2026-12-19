@@ -1,0 +1,12 @@
+*.runs/
+*.cache/
+*.hw/
+*.sim/
+*.ip_user_files/
+.Xil/
+work/
+transcript
+vsim.wlf
+*.jou
+*.log
+*.wlf
