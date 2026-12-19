@@ -40,7 +40,6 @@ https://github.com/user-attachments/assets/35d76e0e-d342-4619-873c-1124db325b11
 
 </div>
 
-![Board showing donE 6](docs/board_photo/board_photo.jpg)
 
 ## Part 1: Single clocked process
 
@@ -109,6 +108,16 @@ Both designs stop at **number = 6 with 9 terms**. Part 2 is three times slower b
 | `reset` | N17 | Centre button (BTNC) |
 | `done_out` | V11 | Green LED |
 | `an[7:0]`, `sseg[7:0]` | — | 7-segment display (active-low) |
+
+### Board photo
+
+<p align="center">
+    <img src="docs/board_photo/board_photo.jpg" alt="Board showing donE 6" width="450">
+</p>
+
+![Board showing donE 6](docs/board_photo/board_photo.jpg)
+
+---
 
 Schematics: [Part 1 RTL](docs/schematics/part1_process/RTL_schematic.pdf) · [Part 2 RTL](docs/schematics/part2_asm/RTL_schematic.pdf)
 Waveforms: [Part 1](docs/waveforms/part1_process/waveP1.pdf) · [Part 2 full](docs/waveforms/part2_asm/fullWaveP2.pdf)
