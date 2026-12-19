@@ -10,6 +10,7 @@
 
 
 </div>
+
 ## Objective
 
 The design searches for the **first number whose 3k+1 sequence has at least 9 terms**:
@@ -25,14 +26,18 @@ The design searches for the **first number whose 3k+1 sequence has at least 9 te
 
 When the answer is found, the search freezes, the `done` LED turns on, and the 7-segment display shows the result.
 
-The same algorithm is built **two methodes**:
+The same algorithm is built **two methods**:
 
 - **Part 1:** one single clocked process
 - **Part 2:** an ASM-based control unit (Moore FSM) with a separate datapath
 
 ## Demo
 <div align="center">
-<video controls src="Demo.mp4" title="Title"></video>
+
+
+https://github.com/user-attachments/assets/35d76e0e-d342-4619-873c-1124db325b11
+
+
 </div>
 
 ## Part 1: Single clocked process
