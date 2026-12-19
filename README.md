@@ -8,11 +8,8 @@
 ![FPGA](https://img.shields.io/badge/FPGA-Artix--7%20100T-orange)
 ![Board](https://img.shields.io/badge/Board-Nexys%20A7-orange)
 
-<!-- Demo video: drag the .mp4 into this spot in GitHub's README editor -->
 
 </div>
-
-
 ## Objective
 
 The design searches for the **first number whose 3k+1 sequence has at least 9 terms**:
@@ -33,6 +30,10 @@ The same algorithm is built **two methodes**:
 - **Part 1:** one single clocked process
 - **Part 2:** an ASM-based control unit (Moore FSM) with a separate datapath
 
+## Demo
+<div align="center">
+<video controls src="Demo.mp4" title="Title"></video>
+</div>
 
 ## Part 1: Single clocked process
 
